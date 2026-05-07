@@ -1,0 +1,38 @@
+.dashboard-wrapper { font-family: sans-serif; background: #f8fafc; min-height: 100vh; }
+.navbar { display: flex; justify-content: space-between; align-items: center; background: #1e293b; color: white; padding: 1rem 2rem; }
+.brand { font-size: 1.25rem; font-weight: bold; }
+.user-info { display: flex; align-items: center; }
+.badge { background: #3b82f6; padding: 0.25rem 0.6rem; border-radius: 50px; font-size: 0.8rem; font-weight: bold; margin-left: 0.5rem; }
+.btn-logout { background: #ef4444; border: none; color: white; padding: 0.5rem 1rem; border-radius: 4px; cursor: pointer; margin-left: 1.5rem; font-weight: bold; }
+
+.content { padding: 2rem; max-width: 1200px; margin: 0 auto; }
+.header-section { margin-bottom: 1.5rem; }
+.subtitle { color: #475569; font-size: 1rem; }
+
+.alert { padding: 1rem; border-radius: 6px; margin-bottom: 1.5rem; font-size: 0.95rem; }
+.success { background: #dcfce7; color: #166534; border: 1px solid #bbf7d0; }
+.danger { background: #fee2e2; color: #991b1b; border: 1px solid #fca5a5; }
+
+.testing-section { background: #eff6ff; border: 1px solid #bfdbfe; padding: 1.5rem; border-radius: 8px; margin-bottom: 2rem; }
+.testing-section h3 { margin-top: 0; color: #1e3a8a; }
+.testing-section p { color: #1e40af; font-size: 0.9rem; margin-bottom: 1rem; }
+.testing-buttons { display: flex; gap: 1rem; }
+.btn-test { padding: 0.6rem 1.2rem; border: none; border-radius: 5px; font-weight: bold; cursor: pointer; color: white; }
+.rbac { background: #8b5cf6; }
+.rbac:hover { background: #7c3aed; }
+
+.table-container { background: white; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; text-align: left; }
+th { background: #f1f5f9; padding: 1rem; color: #475569; font-size: 0.85rem; font-weight: bold; }
+td { padding: 1.2rem 1rem; border-top: 1px solid #e2e8f0; color: #1e293b; font-size: 0.95rem; }
+
+.tag { padding: 0.25rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: bold; }
+.premium { background: #fef3c7; color: #92400e; }
+.normal { background: #e2e8f0; color: #475569; }
+
+.actions { display: flex; gap: 0.5rem; }
+.actions button { padding: 0.4rem 0.8rem; border: none; border-radius: 4px; font-weight: bold; cursor: pointer; font-size: 0.85rem; }
+.btn-edit { background: #e2e8f0; color: #1e293b; }
+.btn-edit:hover { background: #cbd5e1; }
+.btn-delete { background: #fee2e2; color: #991b1b; }
+.btn-delete:hover { background: #fca5a5; }

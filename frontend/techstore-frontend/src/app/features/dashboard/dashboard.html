@@ -1,0 +1,66 @@
+<div class="dashboard-wrapper">
+  <nav class="navbar">
+    <span class="brand">TechStore Inventory</span>
+    <div class="user-info">
+      <span>{{ usuario?.nombre_completo || usuario?.email }} <span class="badge">{{ usuario?.rol }}</span></span>
+      <button (click)="cerrarSesion()" class="btn-logout">Cerrar Sesión</button>
+    </div>
+  </nav>
+
+  <main class="content">
+    <div class="header-section">
+      <h1>Panel de Control de Inventario</h1>
+      <p class="subtitle">Tienda Registrada del Usuario: <strong>ID #{{ usuario?.tienda_id }}</strong></p>
+    </div>
+
+    <div *ngIf="mensajeInfo" class="alert success">
+      <strong>✔ Éxito:</strong> {{ mensajeInfo }}
+    </div>
+    <div *ngIf="errorMensaje" class="alert danger">
+      <strong>🚫 Bloqueado por Seguridad:</strong> {{ errorMensaje }}
+    </div>
+
+    <div class="testing-section">
+      <h3>Pruebas de Laboratorio (RBAC / ABAC)</h3>
+      <div class="testing-buttons">
+        <button (click)="probarCrearRol()" class="btn-test rbac">Probar RBAC: Intentar Crear Rol</button>
+      </div>
+    </div>
+
+    <div class="table-container">
+      <table>
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Producto</th>
+            <th>Categoría</th>
+            <th>Stock</th>
+            <th>Precio</th>
+            <th>Tienda Propietaria</th>
+            <th>Atributo Premium</th>
+            <th>Acciones Permitidas</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr *ngFor="let p of productos">
+            <td>{{ p.id }}</td>
+            <td><strong>{{ p.nombre }}</strong></td>
+            <td>{{ p.categoria }}</td>
+            <td>{{ p.stock }} uni.</td>
+            <td>${{ p.precio }}</td>
+            <td>Tienda ID #{{ p.tienda_id }}</td>
+            <td>
+              <span [class]="p.es_premium ? 'tag premium' : 'tag normal'">
+                {{ p.es_premium ? 'PREMIUM ⭐' : 'NORMAL' }}
+              </span>
+            </td>
+            <td class="actions">
+              <button (click)="actualizarStock(p)" class="btn-edit" title="Actualizar Stock">📦 Editar Stock</button>
+              <button (click)="eliminar(p.id)" class="btn-delete" title="Eliminar">🗑 Borrar</button>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </main>
+</div>
